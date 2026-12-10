@@ -13,6 +13,5 @@ im still learning as a programmer<br><br>i develop things whatever goes through 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=yhnthk&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=yhnthk&icon=0&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
